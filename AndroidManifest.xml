@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AyurGuru"
+        tools:targetApi="31">
+        <activity
+            android:name=".LifestyleActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LegalViewActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DoctorDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OrderStatusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardTen"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardNine"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardEight"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardSeven"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardSix"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardFive"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardFour"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardThree"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardTwo"
+            android:exported="false" />
+        <activity
+            android:name=".MeetingCardOne"
+            android:exported="false" />
+        <activity
+            android:name=".SettingReportBug"
+            android:exported="false" />
+        <activity
+            android:name=".SettingPrivacySecurity"
+            android:exported="false" />
+        <activity
+            android:name=".SettingNotification"
+            android:exported="false" />
+        <activity
+            android:name=".SettingMembership"
+            android:exported="false" />
+        <activity
+            android:name=".SettingMeetingOrders"
+            android:exported="false" />
+        <activity
+            android:name=".SettingHelpSupport"
+            android:exported="false" />
+        <activity
+            android:name=".SettingHealthCard"
+            android:exported="false" />
+        <activity
+            android:name=".SettingDocuments"
+            android:exported="false" />
+        <activity
+            android:name=".SettingAppearance"
+            android:exported="false" />
+        <activity
+            android:name=".SettingAccount"
+            android:exported="false" />
+        <activity
+            android:name=".SettingAbout"
+            android:exported="false" />
+        <activity
+            android:name=".Register"
+            android:exported="false" />
+        <activity
+            android:name=".Login"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="true" />
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/provider_paths" />
+        </provider>
+    </application>
+
+</manifest>

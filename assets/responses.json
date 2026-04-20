@@ -1,0 +1,24 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hi", "hello", "hey"],
+      "responses": ["Hi!", "Hello there!", "Hey! How can I help?"]
+    },
+    {
+      "tag": "bye",
+      "patterns": ["bye", "goodbye", "see you"],
+      "responses": ["Goodbye!", "Take care!", "See you soon!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you"],
+      "responses": ["You're welcome!", "No problem!", "Glad to help!"]
+    },
+    {
+      "tag":"help",
+      "patterns": ["problem", "tell me", "how", "where",""],
+      "responses": ["You can Contact Developer Somil","Contact Mr. Dev.", "Not a Big Problem"]
+    }
+  ]
+}
